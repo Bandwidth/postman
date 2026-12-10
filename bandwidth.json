@@ -34318,7 +34318,7 @@
                                     "value": "application/json"
                                 }
                             ],
-                            "body": "{\n  \"data\": [\n    {\n      \"callbackUrl\": \"https://www.example.com/path/to/resource\",\n      \"id\": \"7hICGStfAfeGxEq3N0lQwO\",\n      \"accountId\": \"1234567\",\n      \"type\": \"TOLLFREE_VERIFICATION_STATUS\",\n      \"basicAuthentication\": {\n        \"username\": \"string\",\n        \"password\": \"string\"\n      },\n      \"createdDate\": \"2023-05-15T13:56:39.965Z\",\n      \"modifiedDate\": \"2023-05-15T13:56:39.965Z\"\n    },\n    {\n      \"callbackUrl\": \"https://www.example.com/path/to/resource\",\n      \"id\": \"7hICGStfAfeGxEq3N0lQwO\",\n      \"accountId\": \"1234567\",\n      \"type\": \"TOLLFREE_VERIFICATION_STATUS\",\n      \"basicAuthentication\": {\n        \"username\": \"string\",\n        \"password\": \"string\"\n      },\n      \"createdDate\": \"2023-05-15T13:56:39.965Z\",\n      \"modifiedDate\": \"2023-05-15T13:56:39.965Z\"\n    }\n  ],\n  \"links\": {\n    \"first\": \"string\",\n    \"next\": \"string\",\n    \"previous\": \"string\",\n    \"last\": \"string\"\n  },\n  \"errors\": [\n    {\n      \"code\": 8944,\n      \"description\": \"string\",\n      \"telephoneNumbers\": [\n        {\n          \"telephoneNumber\": \"string\"\n        },\n        {\n          \"telephoneNumber\": \"string\"\n        }\n      ]\n    },\n    {\n      \"code\": 4307,\n      \"description\": \"string\",\n      \"telephoneNumbers\": [\n        {\n          \"telephoneNumber\": \"string\"\n        },\n        {\n          \"telephoneNumber\": \"string\"\n        }\n      ]\n    }\n  ]\n}",
+                            "body": "{\n  \"data\": [\n    {\n      \"callbackUrl\": \"https://www.example.com/path/to/resource\",\n      \"id\": \"7hICGStfAfeGxEq3N0lQwO\",\n      \"accountId\": \"1234567\",\n      \"type\": \"TOLLFREE_VERIFICATION_STATUS\",\n      \"basicAuthentication\": {\n        \"username\": \"string\",\n        \"password\": \"string\"\n      },\n      \"createdDate\": \"2023-05-15T13:56:39.965Z\",\n      \"modifiedDate\": \"2023-05-15T13:56:39.965Z\"\n    },\n    {\n      \"callbackUrl\": \"https://www.example.com/path/to/resource\",\n      \"id\": \"7hICGStfAfeGxEq3N0lQwO\",\n      \"accountId\": \"1234567\",\n      \"type\": \"TOLLFREE_VERIFICATION_STATUS\",\n      \"basicAuthentication\": {\n        \"username\": \"string\",\n        \"password\": \"string\"\n      },\n      \"createdDate\": \"2023-05-15T13:56:39.965Z\",\n      \"modifiedDate\": \"2023-05-15T13:56:39.965Z\"\n    }\n  ],\n  \"links\": {\n    \"first\": \"string\",\n    \"next\": \"string\",\n    \"previous\": \"string\",\n    \"last\": \"string\"\n  },\n  \"errors\": [\n    {\n      \"code\": 9445,\n      \"description\": \"string\",\n      \"telephoneNumbers\": [\n        {\n          \"telephoneNumber\": \"string\"\n        },\n        {\n          \"telephoneNumber\": \"string\"\n        }\n      ]\n    },\n    {\n      \"code\": 9633,\n      \"description\": \"string\",\n      \"telephoneNumbers\": [\n        {\n          \"telephoneNumber\": \"string\"\n        },\n        {\n          \"telephoneNumber\": \"string\"\n        }\n      ]\n    }\n  ]\n}",
                             "cookie": [],
                             "_postman_previewlanguage": "json"
                         },
@@ -37349,7 +37349,7 @@
                                         "type": "text/plain"
                                     },
                                     "key": "status",
-                                    "value": "CONNECTED"
+                                    "value": "DISCONNECTED"
                                 },
                                 {
                                     "disabled": false,
@@ -37423,7 +37423,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "status",
-                                            "value": "CONNECTED"
+                                            "value": "DISCONNECTED"
                                         },
                                         {
                                             "disabled": false,
@@ -37515,7 +37515,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "status",
-                                            "value": "CONNECTED"
+                                            "value": "DISCONNECTED"
                                         },
                                         {
                                             "disabled": false,
@@ -37607,7 +37607,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "status",
-                                            "value": "CONNECTED"
+                                            "value": "DISCONNECTED"
                                         },
                                         {
                                             "disabled": false,
@@ -37699,7 +37699,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "status",
-                                            "value": "CONNECTED"
+                                            "value": "DISCONNECTED"
                                         },
                                         {
                                             "disabled": false,
@@ -37791,7 +37791,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "status",
-                                            "value": "CONNECTED"
+                                            "value": "DISCONNECTED"
                                         },
                                         {
                                             "disabled": false,
@@ -37883,7 +37883,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "status",
-                                            "value": "CONNECTED"
+                                            "value": "DISCONNECTED"
                                         },
                                         {
                                             "disabled": false,
@@ -37975,7 +37975,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "status",
-                                            "value": "CONNECTED"
+                                            "value": "DISCONNECTED"
                                         },
                                         {
                                             "disabled": false,
@@ -38067,7 +38067,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "status",
-                                            "value": "CONNECTED"
+                                            "value": "DISCONNECTED"
                                         },
                                         {
                                             "disabled": false,
@@ -38168,7 +38168,7 @@
                                                 "type": "text/plain"
                                             },
                                             "key": "status",
-                                            "value": "CONNECTED"
+                                            "value": "DISCONNECTED"
                                         },
                                         {
                                             "disabled": false,
